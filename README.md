@@ -2,9 +2,11 @@
 
 It's **Thursday, December 29, 2011, at 23:59:59** in Apia, Samoa. One second passes. Which date do you write down?
 
+**[Play The Missing Friday](https://savvyinsight.github.io/the-missing-friday/)**
+
 Play six real moments when a clock's next tick takes some thought. Choose an answer, turn the calendar back and forth, then take the case home as a Python regression test. Each exhibit has a permanent fragment link and a citation to the exact time-zone rules behind it.
 
-![The Apia exhibit shows a paper calendar set to December 29 beside three possible dates for the next second.](docs/preview.png)
+[![The Apia exhibit shows a paper calendar set to December 29 beside three possible dates for the next second.](docs/preview.png)](https://savvyinsight.github.io/the-missing-friday/#apia)
 
 ## Play
 
