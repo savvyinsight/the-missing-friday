@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f4e9">
+  <meta name="description" content="Play through six real clock changes. Predict the next second, reveal the local time, and take home a Python regression test.">
+  <title>The Missing Friday — A playable museum of time</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/museum.css">
+  <script src="assets/exhibits.js" defer></script>
+  <script src="assets/museum.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#exhibit">Skip to puzzle</a>
+  <div class="shell">
+    <header class="masthead">
+      <div class="masthead-line">
+        <h1>The Missing <em>Friday</em><span aria-hidden="true">.</span></h1>
+        <nav aria-label="Museum navigation">
+          <a href="#collection">Exhibit index <span aria-hidden="true">↓</span></a>
+          <a href="https://github.com/savvyinsight/the-missing-friday">GitHub <span aria-hidden="true">↗</span></a>
+        </nav>
+      </div>
+      <p>A playable museum of six real moments when clocks did something unexpected.</p>
+    </header>
+
+    <main>
+      <noscript><p>Enable JavaScript to play the six exhibits. The <a href="checks/apia.py">Apia regression test</a> also runs offline with Python 3.9 or newer.</p></noscript>
+      <section id="exhibit" class="exhibit" aria-labelledby="question" hidden>
+        <figure class="artifact" data-color="terracotta">
+          <figcaption><span id="exhibit-number"></span><span id="zone"></span></figcaption>
+          <div class="paper" id="calendar">
+            <div class="rings" aria-hidden="true"><i></i><i></i></div>
+            <div class="sheet">
+              <div class="month"><span id="calendar-month"></span><span id="calendar-year"></span></div>
+              <div class="day" id="calendar-day"></div>
+              <div class="weekday" id="calendar-weekday"></div>
+              <div class="clock" id="clock"></div>
+            </div>
+          </div>
+          <div class="artifact-foot"><span class="tick-indicator" id="phase"></span><button type="button" id="toggle-clock" hidden></button></div>
+        </figure>
+        <div class="play">
+          <p class="location"><span aria-hidden="true" class="location-marker"></span><span id="location"></span></p>
+          <h2 id="question" tabindex="-1"></h2>
+          <p id="prompt" class="prompt"></p>
+          <div id="choices" class="choices" role="group" aria-labelledby="question"></div>
+          <div id="reveal" class="reveal" hidden>
+            <p id="verdict" class="verdict"></p>
+            <h3 id="reveal-title" tabindex="-1"></h3>
+            <p id="story"></p>
+            <p class="lesson" id="lesson"></p>
+            <div class="resources"><a id="download" download>↓ Python test</a><a id="source">Study the source ↗</a></div>
+            <div class="reveal-nav"><a class="next" id="next">Next exhibit →</a><button class="text-button" type="button" id="retry">Play again</button></div>
+          </div>
+          <div class="share"><button class="text-button" type="button" id="share">Copy exhibit link</button><span role="status" id="share-status"></span></div>
+        </div>
+      </section>
+
+      <section id="collection" class="collection" aria-labelledby="collection-title">
+        <div class="collection-heading"><h2 id="collection-title" tabindex="-1">The exhibit index</h2><p id="progress"></p></div>
+        <ol id="index-list"></ol>
+      </section>
+    </main>
+    <footer><span>The Missing Friday</span><a href="https://data.iana.org/time-zones/releases/tzdata2025b.tar.gz">Historical data · IANA tzdb 2025b ↗</a></footer>
+  </div>
+</body>
+</html>

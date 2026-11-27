@@ -1,0 +1,17 @@
+name: Suggest an exhibit
+description: Nominate a historical clock change for a new puzzle.
+body:
+  - type: textarea
+    id: example
+    attributes:
+      label: Where and when?
+      description: Give the place, time zone, and the local time on each side of the change.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: What source records the change?
+      description: Link to the time-zone database entry or a primary historical record.
+    validations:
+      required: true
